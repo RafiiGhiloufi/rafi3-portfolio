@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafi3 | Modern Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Theme Toggle -->
+    <button class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+        <i class="fas fa-sun"></i>
+    </button>
+
+    <!-- Floating Elements for Background -->
+    <div class="floating-shapes">
+        <div class="shape s1"></div>
+        <div class="shape s2"></div>
+        <div class="shape s3"></div>
+        <div class="shape s4"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="nav-logo">Rafi3<span class="neon-dot">.</span></div>
+        <div class="nav-links">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#services" class="nav-link">Services</a>
+            <a href="#showcase" class="nav-link">Showcase</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </div>
+        <div class="mobile-menu-btn" id="mobileMenuBtn">
+            <div class="menu-line"></div>
+            <div class="menu-line"></div>
+            <div class="menu-line"></div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge animate-float">🚀 Available for Work</div>
+            <h1 class="hero-title">
+                <span class="title-word title-word-1">Crafting</span>
+                <span class="title-word title-word-2">Digital</span>
+                <span class="title-word title-word-3">Experiences</span>
+            </h1>
+            <p class="hero-subtitle">
+                I transform ideas into <span class="highlight">modern</span>, 
+                <span class="highlight">interactive</span> & 
+                <span class="highlight">high-performance</span> websites
+            </p>
+            <div class="hero-buttons">
+                <button class="btn-primary" id="exploreBtn">
+                    Explore My Work <i class="fas fa-arrow-right"></i>
+                </button>
+                <button class="btn-secondary" id="contactBtn">
+                    <i class="fas fa-paper-plane"></i> Let's Talk
+                </button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-count="50">0</span>
+                    <span class="stat-label">Projects</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="100">0</span>
+                    <span class="stat-label">Happy Clients</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="3">0</span>
+                    <span class="stat-label">Years Exp</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-card card1">
+                <div class="card-content">
+                    <i class="fas fa-code"></i>
+                    <h3>Clean Code</h3>
+                </div>
+            </div>
+            <div class="floating-card card2">
+                <div class="card-content">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Fast & Smooth</h3>
+                </div>
+            </div>
+            <div class="floating-card card3">
+                <div class="card-content">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Responsive</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="section-header">
+            <h2 class="section-title">About <span class="neon-text">Me</span></h2>
+            <p class="section-subtitle">The passion behind the pixels</p>
+        </div>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Hello, I'm <span class="gradient-text">Rafi3</span> 👋</h3>
+                <p>
+                    A passionate <strong>Frontend Developer</strong> specializing in creating 
+                    stunning, user-centric web experiences. With a keen eye for design 
+                    and a love for clean code, I bridge the gap between aesthetics 
+                    and functionality.
+                </p>
+                <p>
+                    My expertise lies in crafting <strong>modern interfaces</strong> that not only 
+                    look incredible but also deliver exceptional performance across 
+                    all devices.
+                </p>
+                <div class="skills">
+                    <span class="skill-tag">HTML5</span>
+                    <span class="skill-tag">CSS3</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">UI/UX Design</span>
+                    <span class="skill-tag">Responsive Design</span>
+                    <span class="skill-tag">Performance</span>
+                </div>
+            </div>
+            <div class="about-visual">
+                <div class="pulse-ring"></div>
+                <div class="pulse-ring delay-1"></div>
+                <div class="pulse-ring delay-2"></div>
+                <div class="about-card">
+                    <i class="fas fa-heart heartbeat"></i>
+                    <h4>Passionate Developer</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="section-header">
+            <h2 class="section-title">My <span class="neon-text">Services</span></h2>
+            <p class="section-subtitle">Transforming visions into reality</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-paint-brush"></i>
+                </div>
+                <h3>Modern Web Design</h3>
+                <p>Eye-catching designs with latest trends, animations, and user-focused interfaces.</p>
+                <ul class="service-features">
+                    <li><i class="fas fa-check"></i> UI/UX Design</li>
+                    <li><i class="fas fa-check"></i> Prototyping</li>
+                    <li><i class="fas fa-check"></i> Custom Graphics</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3>Frontend Development</h3>
+                <p>Clean, efficient, and scalable code that brings designs to life with precision.</p>
+                <ul class="service-features">
+                    <li><i class="fas fa-check"></i> Interactive Elements</li>
+                    <li><i class="fas fa-check"></i> Performance Optimization</li>
+                    <li><i class="fas fa-check"></i> Cross-browser Compatible</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                <h3>Landing Pages</h3>
+                <p>High-converting, fast-loading landing pages that capture attention instantly.</p>
+                <ul class="service-features">
+                    <li><i class="fas fa-check"></i> SEO Optimized</li>
+                    <li><i class="fas fa-check"></i> Mobile First</li>
+                    <li><i class="fas fa-check"></i> A/B Testing Ready</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-tachometer-alt"></i>
+                </div>
+                <h3>UI Showcases</h3>
+                <p>Interactive UI components and micro-interactions that enhance user experience.</p>
+                <ul class="service-features">
+                    <li><i class="fas fa-check"></i> Custom Animations</li>
+                    <li><i class="fas fa-check"></i> Component Libraries</li>
+                    <li><i class="fas fa-check"></i> Motion Design</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Showcase Section -->
+    <section class="showcase" id="showcase">
+        <div class="section-header">
+            <h2 class="section-title">UI <span class="neon-text">Showcase</span></h2>
+            <p class="section-subtitle">Interactive components & designs</p>
+        </div>
+        <div class="showcase-grid">
+            <div class="showcase-item">
+                <div class="showcase-preview">
+                    <div class="demo-ui demo-1">
+                        <div class="demo-header">
+                            <div class="demo-dots">
+                                <span class="demo-dot red"></span>
+                                <span class="demo-dot yellow"></span>
+                                <span class="demo-dot green"></span>
+                            </div>
+                        </div>
+                        <div class="demo-content">
+                            <div class="demo-card"></div>
+                            <div class="demo-card"></div>
+                            <div class="demo-card"></div>
+                        </div>
+                    </div>
+                </div>
+                <h3>Glassmorphism Cards</h3>
+                <p>Modern blurred background effects</p>
+            </div>
+            <div class="showcase-item">
+                <div class="showcase-preview">
+                    <div class="demo-ui demo-2">
+                        <div class="loading-animation">
+                            <div class="loading-dot"></div>
+                            <div class="loading-dot"></div>
+                            <div class="loading-dot"></div>
+                        </div>
+                    </div>
+                </div>
+                <h3>Animated Loaders</h3>
+                <p>Smooth loading animations</p>
+            </div>
+            <div class="showcase-item">
+                <div class="showcase-preview">
+                    <div class="demo-ui demo-3">
+                        <button class="demo-button">Hover Me</button>
+                    </div>
+                </div>
+                <h3>Interactive Buttons</h3>
+                <p>Creative hover effects</p>
+            </div>
+            <div class="showcase-item">
+                <div class="showcase-preview">
+                    <div class="demo-ui demo-4">
+                        <div class="toggle-switch">
+                            <div class="toggle-knob"></div>
+                        </div>
+                    </div>
+                </div>
+                <h3>Toggle Switches</h3>
+                <p>Custom interactive elements</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="section-header">
+            <h2 class="section-title">Let's <span class="neon-text">Connect</span></h2>
+            <p class="section-subtitle">Ready to bring your project to life?</p>
+        </div>
+        <div class="contact-content">
+            <div class="contact-info">
+                <div class="contact-card">
+                    <div class="contact-icon discord">
+                        <i class="fab fa-discord"></i>
+                    </div>
+                    <h3>Discord</h3>
+                    <p>roplayermcff</p>
+                    <button class="contact-btn" data-text="roplayermcff">
+                        Copy Username <i class="fas fa-copy"></i>
+                    </button>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon instagram">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <h3>Instagram</h3>
+                    <p>@vip___rafii</p>
+                    <a href="https://www.instagram.com/vip___rafii/" target="_blank" class="contact-btn">
+                        Visit Profile <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>+216 28 064 989</p>
+                    <a href="https://wa.me/21628064989" target="_blank" class="contact-btn">
+                        Send Message <i class="fas fa-comment"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="contact-cta">
+                <h3>Have a project in mind?</h3>
+                <p>Let's discuss how we can create something amazing together.</p>
+                <button class="btn-primary btn-large" id="projectBtn">
+                    Start a Project <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">Rafi3<span class="neon-dot">.</span></div>
+            <p class="footer-tagline">Crafting digital experiences that inspire</p>
+            <div class="footer-social">
+                <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-codepen"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+            </div>
+            <p class="footer-copyright">© 2025 Rafi3. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
